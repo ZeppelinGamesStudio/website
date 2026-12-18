@@ -1,5 +1,8 @@
+# AdMob direct accounts
 google.com, pub-2680995375736509, DIRECT, f08c47fec0942fa0
 google.com, pub-1780391440861181, DIRECT, f08c47fec0942fa0
+
+# Existing seller declarations (including the original Unity Ads account)
 33across.com, 0010b00002MptSLAAZ, RESELLER, bbea06d9c4d2853c
 aceex.io, 1926, RESELLER, b1cf3c874d5c6682
 adform.com, 716, RESELLER
@@ -1784,7 +1787,7 @@ richaudience.com, IBgrMXsP4O, RESELLER
 richaudience.com, O2hIZpokwO, RESELLER
 richaudience.com, QjHuk6yVjA, RESELLER
 risecodes.com, 6022acddc8b2f90001767980, RESELLER
-risecodes.com, 66fab6981efdb80001a3dadc, RESELLER
+risecodes.com, 66fab6981efdb80001a3dadc, RESELLER, 79929e88b2ba73bc
 risecodes.com, 67e92bf7698942000140acce, RESELLER
 risecodes.com, 685c25b72cb7980001e4ff27, RESELLER
 risecodes.com, 64e346c45ab8e700016b45cd, RESELLER
@@ -2161,7 +2164,7 @@ themediagrid.com, fh3tkj, RESELLER, 35d5010d7789b49d
 themediagrid.com, FWN84J, RESELLER, 35d5010d7789b49d
 themediagrid.com, NG9STC, RESELLER, 35d5010d7789b49d
 themediagrid.com, R28I9J, RESELLER, 35d5010d7789b49d
-themediagrid.com, WS2D8N, RESELLER, 35d5010d7789b49d
+themediagrid.com, WS2D8N, RESELLER, 9fac4a4a87c2a44f
 themediagrid.com, 1283WV, RESELLER, 35d5010d7789b49d
 themediagrid.com, 8ZRKBE, RESELLER, 35d5010d7789b49d
 themediagrid.com, A8X5S7, RESELLER, 35d5010d7789b49d
@@ -2514,6 +2517,9 @@ trustedstack.com, TS677PGY3, RESELLER
 152media.info, 152M491, RESELLER
 adyoulike.com, 721f20f70910d379981dc19ec5da709f, RESELLER
 axonix.com, 59204, RESELLER
+
+# Unity Ads (additional account and new seller declarations)
+# Shared sellers already listed above are not repeated.
 brightmountainmedia.com, 2686958, RESELLER
 e-planning.net, 79ded3cfca3d3b78, RESELLER, c1ba615865ed87b2
 e-planning.net, 6a7f877127485fdb, RESELLER, c1ba615865ed87b2
@@ -2586,3 +2592,52 @@ smaato.com, 1100055750, RESELLER, 07bcf65f187117b4
 smaato.com, 1100059345, RESELLER, 07bcf65f187117b4
 adwmg.com, 159512, RESELLER, c9688a22012618e7
 dauup.com, 34222, RESELLER, 4daba13e2b0dfd9
+
+# Liftoff / Vungle (direct account and new seller declarations)
+# Shared sellers already listed above are not repeated.
+liftoff.ai, 6b247a1dcd1040de1bbe0002, DIRECT, c107d686becd2d77
+vungle.com, 6b247a1dcd1040de1bbe0002, DIRECT, c107d686becd2d77
+admanmedia.com, 20, RESELLER
+adwmg.com, 101303, RESELLER, c9688a22012618e7
+betweendigital.com, 47049, RESELLER
+bid-matrix.com, c234315848988d17, RESELLER
+bidmachine.io, 147, RESELLER
+bidmachine.io, 148, RESELLER
+bidmachine.io, 189, RESELLER
+bidmachine.io, 190, RESELLER
+bidmachine.io, 192, RESELLER
+bidmachine.io, 258, RESELLER
+bigo.sg, 8m4jk4b9d6, RESELLER
+display.io, 222480, RESELLER
+eskimi.com, 2020001211, RESELLER
+freewheel.tv, 548888-r-523319, RESELLER, 74e8e47458f74754
+freewheel.tv, 548888-r-524565, RESELLER, 74e8e47458f74754
+freewheel.tv, sg1332502, RESELLER, 74e8e47458f74754
+hyperaudience.com, 312, RESELLER
+hyperaudience.com, 313, RESELLER
+ignitemediatech.com, pub_11114, RESELLER
+kargo.com, 9101, RESELLER, 98ccdd9948ed08da
+kargo.com, 9186, RESELLER, 98ccdd9948ed08da
+lijit.com, 567230, RESELLER, fafdf38b16bf6b2b
+media.net, 8CAOK5V3Y, RESELLER, 818f58666cabc936
+mindtos.com, maca7398339177c05, RESELLER
+openx.com, 564972066, RESELLER, 6a698e2ec38604c6
+pubeasy.io, 110579, RESELLER
+pubmatic.com, 168216, RESELLER, 5d62403b186f2ace
+pubmatic.com, 168363, RESELLER, 5d62403b186f2ace
+pubmatic.com, 168367, RESELLER, 5d62403b186f2ace
+rtbmax.com, 68b8fb28c310663c8d21c90e, RESELLER
+sharethrough.com, 4343, RESELLER, d53b998a7bd4ecd2
+sharethrough.com, 4383, RESELLER, d53b998a7bd4ecd2
+sharethrough.com, 4610, RESELLER, d53b998a7bd4ecd2
+sharethrough.com, 4811, RESELLER, d53b998a7bd4ecd2
+silvermob.com, 576, RESELLER
+smartadserver.com, 4811, RESELLER, 060d053dcf45cbf3
+taurusx.com, 70090, RESELLER
+toponad.com, 16513d1e193a2a, RESELLER, 1d49fe424a1a456d
+tradplusad.com, cc37417e7e7108a3, RESELLER
+triplelift.com, 14740, RESELLER, 6c33edb13117fd86
+triplelift.com, 14826, RESELLER, 6c33edb13117fd86
+ushareit.com, LCc6b8b1c8aca38e6f, RESELLER
+verve.com, 1007302, RESELLER, 0c8f5958fc2d6282
+visiblemeasures.com, 1090, RESELLER
