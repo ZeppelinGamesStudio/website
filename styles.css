@@ -913,7 +913,7 @@ button:focus-visible {
 
 .policy-document {
     min-width: 0;
-    overflow: hidden;
+    overflow: clip;
     background: var(--policy-surface);
     border: 1px solid var(--policy-line);
     border-radius: 8px;
@@ -921,6 +921,10 @@ button:focus-visible {
 
 .policy-section {
     padding: clamp(1.75rem, 4vw, 3rem);
+    scroll-margin-top: 104px;
+}
+
+.policy-section h3[id] {
     scroll-margin-top: 104px;
 }
 
